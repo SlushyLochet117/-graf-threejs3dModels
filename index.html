@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú de Modelos 3D</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1e1e2f;
+            color: white;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        h1 {
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            display: block;
+            width: 300px;
+            margin: 10px auto;
+            padding: 15px;
+            background-color: #ff6600;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ff8533;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Selecciona un ejemplo</h1>
+
+    <a class="btn" href="examples/webgl_loader_collada_kinematics.html">Collada Kinematics</a>
+    <a class="btn" href="examples/webgl_loader_collada_skinning.html">Collada Skinning</a>
+    <a class="btn" href="examples/webgl_loader_collada.html">Collada Básico</a>
+    <a class="btn" href="examples/webgl_loader_fbx.html">FBX Loader</a>
+    <a class="btn" href="examples/webgl_loader_gltf_avif.html">GLTF AVIF</a>
+    <a class="btn" href="examples/webgl_loader_gltf_compressed.html">GLTF Compressed</a>
+
+</body>
+</html>
